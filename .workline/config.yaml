@@ -1,0 +1,23 @@
+# workline on hushkeys: what the line does here. Every key:
+# https://github.com/JN0V/workline/blob/v1.0.0-rc.5/docs/config.md
+forge: github
+# How far the roles go alone. The merge keeps its own key, unset here: a
+# person merges every pull request (nothing is published from main).
+autonomy: normal
+routing:
+  events:
+    # An issue's state label wakes its role: refine the product owner,
+    # needs-tests the tester, ready the developer.
+    issue: [product-owner, tester, developer]
+    pre-push: [committer, documentalist]
+    merge-request: [committer, documentalist, reviewer]
+roles:
+  documentalist:
+    settings:
+      # The README is the only hand-kept doc. reports/ is written by
+      # `hushkeys bench` and `hushkeys reports`: records, not docs.
+      docs: ["*.md"]
+      history: ["reports/**"]
+      # The code the README describes: a file added there under no doc's
+      # sources is reported.
+      documented: ["bin/**", "install.sh", "systemd/**", "config/**"]
