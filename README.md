@@ -1,3 +1,21 @@
+<!-- workline
+sources:
+  - bin/hushkeys
+  - bin/hushkeys-env.sh
+  - bin/hushkeys-daemon
+  - bin/hushkeys-daemon.py
+  - bin/hushkeys-indicator
+  - bin/hushkeys-bench.py
+  - bin/transcribe.py
+  - install.sh
+  - config/config.example
+  - config/vocabulary.txt.example
+  - systemd/hushkeys-daemon.service
+  - systemd/nvidia-uvm-reload.service
+  - reports/README.md
+checked: 05ba634
+-->
+
 <p align="center"><img src="assets/logo.svg" width="128" alt="hushkeys"></p>
 
 # hushkeys — offline dictation
